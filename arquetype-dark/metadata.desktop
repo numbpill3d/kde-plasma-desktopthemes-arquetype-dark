@@ -1,0 +1,25 @@
+[Desktop Entry]
+Name=Arquetype-Dark
+
+X-KDE-PluginInfo-Author=Arquetype Team
+X-KDE-PluginInfo-Email=arquetype.project@gmail.com
+X-KDE-PluginInfo-Name=arquetype-dark
+X-KDE-PluginInfo-Version=5.16
+X-KDE-PluginInfo-Website=https://arquetype.org
+X-KDE-PluginInfo-Category=
+X-KDE-PluginInfo-Depends=
+X-KDE-PluginInfo-License=CC-BY-4.0
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=5.0
+
+[Wallpaper]
+defaultWallpaperTheme=Next
+defaultFileSuffix=.png
+defaultWidth=1920
+defaultHeight=1080
+
+[ContrastEffect]
+enabled=true
+contrast=0.2
+intensity=2.0
+saturation=1.7
